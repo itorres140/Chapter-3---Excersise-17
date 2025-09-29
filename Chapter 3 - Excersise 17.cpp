@@ -1,5 +1,7 @@
-// Chapter 3 - Excersise 17.cpp : This file contains the 'main' function. Program execution begins and ends there.
-//
+// Program File Name Chapter 2 Excercise 3 - Math Tutor.cpp : 
+// Programmer: Isaac Torres
+// Date: 9/28/2025
+// Requirements: Display numbers back to the user and display back to the sum
 
 #include <iostream>
 using namespace std;
@@ -27,5 +29,7 @@ int main()
 	// Calculate the sum and display it
 	sum = num1 + num2;
 	cout << sum << endl;
+
+	return 0;
 }
 
